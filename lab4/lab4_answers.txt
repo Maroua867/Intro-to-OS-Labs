@@ -1,0 +1,4 @@
+Lab4 - Maroua867
+suspects.txt = 10.0.0.9 7
+block.sh tested: BLOCK 0, not suspect 1, Usage 2
+healthcheck.sh and logstats.sh tested
